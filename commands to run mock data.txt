@@ -1,0 +1,5 @@
+cd /d d:\agri-mycosense
+pip install pandas numpy scikit-learn opencv-python xgboost joblib
+python train_model.py
+python test_ml_direct.py
+python grain_defect_classifier_hackathon.py
